@@ -20,7 +20,7 @@
         "name": "1DPI"
     },
     {
-        "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/HHPanda.png",
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/HHPanda.png",
         "fileHash": "sha256-dddf61bdaceb815193e9447838081932593fdb5a4b7b7a6ab1e7b37299344c0d",
         "apiVersion": 1,
         "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
@@ -40,7 +40,7 @@
         "name": "HHPanda"
     },
     {
-        "iconUrl": "https://tutien.com.vn/favicon.ico",
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/favicon.ico",
         "fileHash": "sha256-08aad0c6d71b38926c7f6dfbb934733f6551a7844662df6f08d727e6047f4af1",
         "apiVersion": 1,
         "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
@@ -62,7 +62,7 @@
         "name": "TuTienTV"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
+        "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/faviconV2.png",
         "fileHash": "sha256-fbe4a1f9b067d40abc28b7155ba38837a199d5b8b01f418bdeb671103fe99194",
         "apiVersion": 1,
         "repositoryUrl": "https://khanhhote09-spec.github.io/Kho-/",
