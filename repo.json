@@ -1,9 +1,9 @@
 {
   "name": "HHTQ",
   "description": "https://rentry.org/cs3vn/",
-  "iconUrl": "https://raw.githubusercontent.com/khanhhote09-spec/repo.json/main/amine.png",
+  "iconUrl": "https://raw.githubusercontent.com/mrbume01/amine/main/amine.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/mrbum01/amine/main/plugins.json"
+    "https://raw.githubusercontent.com/mrbume01/amine/main/plugins.json"
   ]
 }
