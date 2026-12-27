@@ -56,7 +56,7 @@
     "version": 1,
     "internalName": "TutienTV",
     "description": "Hoạt hình TQ Vetsub Thuyết minh",
-    "url": "https://raw.githubusercontent.com/mrbume01/amine/main/TuTienTV.cs3",
+    "url": "https://raw.githubusercontent.com/mrbume01/amine/main/TutienTV.cs3",
     "name": "Tutien TV"
   },
   {
@@ -70,7 +70,7 @@
       "mrbume01"
     ],
     "tvTypes": [
-      "Hoạt hình",
+      "Anime",
       "AnimeMovie"
     ],
     "version": 1,
