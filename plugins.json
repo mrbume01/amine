@@ -10,12 +10,11 @@
       "mrbume01"
     ],
     "tvTypes": [
-      "Anime",
-      "AsianDrama"
+      "Others",
     ],
     "version": 1,
     "internalName": "1DPI",
-    "description": "dns",
+    "description": "Vượt chặn DPI cho cả app. Có DNS riêng nên không bị lỗi tên miền. Cài xong tự bật; bấm nút cài đặt của plugin để bật/tắt.",
     "url": "https://raw.githubusercontent.com/mrbume01/amine/main/1DPI.cs3",
     "name": "1DPI"
   },
