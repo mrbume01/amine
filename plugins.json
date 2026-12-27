@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/1DPI.png",
-    "apiVersion": 1,
+    "apiVersion": 3,
     "repositoryUrl": "https://khanhhote09-spec.github.io/Kho",
     "fileSize": 253,
-    "status": 3,
+    "status": 1,
     "language": "vi",
     "authors": [
       "Mrbume"
@@ -12,7 +12,7 @@
     "tvTypes": [
       "Others"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "1DPI",
     "description": "DNS",
     "url": "https://raw.githubusercontent.com/mrbume01 /amine/main/1DPI.cs3",
@@ -20,10 +20,10 @@
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
-    "apiVersion": 1,
+    "apiVersion": 3,
     "repositoryUrl": "https://khanhhote09-spec.github.io/Kho",
     "fileSize": 8336,
-    "status": 3,
+    "status": 1,
     "language": "vi",
     "authors": [
       "Mrbume"
@@ -31,7 +31,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "Yanhh3d",
     "description": "Hoạt Hình TQ",
     "url": "https://raw.githubusercontent.com/mrbume01 /amine/main/Yanhh3d.cs3",
@@ -39,10 +39,10 @@
   },
   {
     "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/HHPanda.png",
-    "apiVersion": 1,
+    "apiVersion": 3,
     "repositoryUrl": "https://khanhhote09-spec.github.io/Kho",
     "fileSize": 8224,
-    "status": 3,
+    "status": 1,
     "language": "vi",
     "authors": [
       "Mrbume"
@@ -50,7 +50,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "HHPanda",
     "description": "Hoạt Hình TQ",
     "url": "https://raw.githubusercontent.com/mrbume01/amine/main/HHPanda.cs3",
@@ -58,10 +58,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/mrbume01/anh/main/favicon.ico",
-    "apiVersion": 1,
+    "apiVersion": 3,
     "repositoryUrl": "https://khanhhote09-spec.github.io/Kho",
     "fileSize": 6124,
-    "status": 3,
+    "status": 1,
     "language": "vi",
     "authors": [
       "Mrbume"
@@ -69,7 +69,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 1,
+    "version": 3,
     "internalName": "TuTienTV",
     "description": "Hoạt Hình TQ",
     "url": "https://raw.githubusercontent.com/mrbume01/amine/main/TuTienTV.cs3",
