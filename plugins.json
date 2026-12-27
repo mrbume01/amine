@@ -1,0 +1,79 @@
+[
+    {
+        "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/1DPI.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://raw.githubusercontent.com/mrbume01/amine/",
+        "fileSize": 252626,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 10,
+        "internalName": "1DPI",
+        "description": "V\u01b0\u1ee3t ch\u1eb7n DPI cho c\u1ea3 app. C\u00f3 DNS ri\u00eang n\u00ean kh\u00f4ng b\u1ecb l\u1ed7i t\u00ean mi\u1ec1n. C\u00e0i xong t\u1ef1 b\u1eadt; b\u1ea5m n\u00fat c\u00e0i \u0111\u1eb7t c\u1ee7a plugin \u0111\u1ec3 b\u1eadt/t\u1eaft.",
+        "url": "https://raw.githubusercontent.com/mrbume01/amine/1DPI.cs3",
+        "name": "1DPI"
+    },
+    {
+        "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/HHPanda.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://raw.githubusercontent.com/mrbume01/amine/",
+        "fileSize": 82241,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 9,
+        "internalName": "HHPanda",
+        "url": "https://raw.githubusercontent.com/mrbume01/amine/HHPanda.cs3",
+        "name": "HHPanda"
+    },
+    {
+        "iconUrl": "https://tutien.com.vn/favicon.ico",
+        "apiVersion": 1,
+        "repositoryUrl": "https://raw.githubusercontent.com/mrbume01/amine/",
+        "fileSize": 61258,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "Cartoon",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TuTienTV",
+        "url": "https://raw.githubusercontent.com/mrbume01/amine/TuTienTV.cs3",
+        "name": "TuTienTV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
+        "apiVersion": 1,
+        "repositoryUrl": "https://raw.githubusercontent.com/mrbume01/amine/",
+        "fileSize": 83365,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Sodium"
+        ],
+        "tvTypes": [
+            "Cartoon"
+        ],
+        "version": 40,
+        "internalName": "Yanhh3d",
+        "url": "https://raw.githubusercontent.com/mrbume01/amine/Yanhh3d.cs3",
+        "name": "Yanhh3d"
+    }
+]
