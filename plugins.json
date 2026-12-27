@@ -15,7 +15,7 @@
     ],
     "version": 1,
     "internalName": "1DPI",
-    "description": "\u01b0\u1ee3t ch\u1eb7n DPI cho c\u1ea3 app. C\u00f3 DNS ri\u00eang n\u00ean kh\u00f4ng b\u1ecb l\u1ed7i t\u00ean mi\u1ec1n. C\u00e0i xong t\u1ef1 b\u1eadt; b\u1ea5m n\u00fat c\u00e0i \u0111\u1eb7t c\u1ee7a plugin \u0111\u1ec3 b\u1eadt/t\u1eaft",
+    "description": "dns",
     "url": "https://raw.githubusercontent.com/mrbume01/amine/main/1DPI.cs3",
     "name": "1DPI"
   },
